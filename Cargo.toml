@@ -1,0 +1,45 @@
+[package]
+name = "lights"
+version = "0.1.0"
+edition = "2024"
+description = "Low-latency LIFX Neon Flex DJ sync controller for Rekordbox and DDJ-400 on macOS"
+publish = false
+
+[lib]
+name = "lights"
+path = "src/lib.rs"
+
+[[bin]]
+name = "lights"
+path = "src/main.rs"
+
+[dependencies]
+cpal = "0.16.0"
+eframe = "0.37"
+if-addrs = "0.13"
+midir = "0.11.2"
+ringbuf = "0.6.0"
+rosc = "0.11"
+rustfft = "6.4.1"
+rusty_link = "0.4.8"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["test-util"] }
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"
+unwrap_used = "warn"
+
+[profile.dev.package."*"]
+opt-level = 2

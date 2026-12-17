@@ -1,0 +1,28 @@
+lifx_port = 56700
+max_fps = 25
+clock_source = "ableton_link"
+osc_port = 9000
+osc_forward_beat_triggers = false
+
+[phrase_release]
+auto_enabled = true
+intro_ms = 500.0
+verse_ms = 500.0
+up_ms = 500.0
+chorus_ms = 200.0
+down_ms = 5000.0
+bridge_ms = 500.0
+outro_ms = 2000.0
+default_ms = 400.0
+
+[phrase_brightness]
+auto_enabled = true
+intro = 0.5
+verse = 0.5
+up = 0.5
+chorus = 1.0
+down = 0.5
+bridge = 0.5
+outro = 0.5
+default = 0.5
+strobe = 0.6000000238418579
